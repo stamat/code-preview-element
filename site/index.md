@@ -293,8 +293,16 @@ that moves under an anchor link.
 A frame in a text column is a ~700px viewport, and the media queries inside read that
 honestly — so a responsive sample only ever shows its narrow layout.
 `viewport-width="1024"` renders at a real 1024px and scales the result to fit, so the
-wider breakpoints apply. `viewport-widths` adds the buttons — or narrow your window and
-watch it fall back on its own.
+wider breakpoints apply, even when the outer window gets narrower.
+
+Choose **375px**, **768px**, or **1024px** to see one, two, or three columns. Choose
+**Fit** before narrowing the window if you want the frame to follow the width of the
+docs column.
+
+If you are reporting a breakpoint problem, include the selected width and the outer
+window width. A reviewer can open this public demo in a fresh
+[Browser Sandbox](https://cloudbrowser.tv/browser-sandbox) Chrome session to repeat the
+same steps.
 
 <code-preview css="sample.css" theme-attribute="data-theme" viewport-width="1024" viewport-widths="375 768 1024" style="--code-preview-height: 92px">
 {# The one height here that is only right at one column width: this preview is scaled by
